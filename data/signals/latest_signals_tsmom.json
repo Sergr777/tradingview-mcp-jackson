@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T11:00:48.415326+00:00",
+  "generated_at": "2026-12-11T11:54:13.695807+00:00",
   "source": "TSMOM_MULTI_ETF",
   "config": {
     "version": "0.2.1",
@@ -10,37 +10,37 @@
   },
   "portfolio": {
     "weights": {
-      "SPY": 0.0472,
-      "QQQ": 0.0294,
-      "GLD": 0.0402,
-      "SLV": 0.022,
-      "TLT": -0.0956,
-      "IEI": 0.156,
-      "EEM": 0.0331,
-      "IWM": 0.0397,
-      "XLE": 0.033,
-      "XLV": 0.044
+      "SPY": 0.0388,
+      "QQQ": 0.0249,
+      "GLD": 0.0336,
+      "SLV": 0.0181,
+      "TLT": -0.0782,
+      "IEI": 0.1542,
+      "EEM": 0.0238,
+      "IWM": 0.0436,
+      "XLE": 0.0498,
+      "XLV": 0.051
     },
-    "rebalance_date": "2026-11-10",
+    "rebalance_date": "2026-12-10",
     "n_active": 10,
-    "gross_exposure": 0.5402,
+    "gross_exposure": 0.516,
     "direction_neto": "LONG"
   },
   "market_state": {
     "symbol": "MULTI_ETF",
     "prices": {
-      "SPY": 749.92,
-      "QQQ": 674.76,
-      "GLD": 369.36,
-      "SLV": 46.48,
-      "TLT": 80.88,
-      "IEI": 114.56,
-      "EEM": 60.57,
-      "IWM": 280.58,
-      "XLE": 62.21,
-      "XLV": 188.88
+      "SPY": 703.5,
+      "QQQ": 632.6,
+      "GLD": 338.14,
+      "SLV": 39.27,
+      "TLT": 81.55,
+      "IEI": 114.82,
+      "EEM": 57.0,
+      "IWM": 264.13,
+      "XLE": 61.79,
+      "XLV": 179.64
     },
-    "timestamp": "2026-11-10 00:00:00",
+    "timestamp": "2026-12-10 00:00:00",
     "atr_pct": 0.006299,
     "vol_portfolio_anual": 0.1
   },
