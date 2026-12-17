@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:03:50.025772+00:00",
+  "generated_at": "2026-12-17T02:59:09.177760+00:00",
   "source": "RSI2+TSMOM_PORTFOLIO",
   "config": {
     "capital_total": 100000.0,
@@ -22,7 +22,7 @@
       "razon": "senal TSMOM valida",
       "rebalance_date": "2026-12-10",
       "n_activos": 10,
-      "gross_exposure": 0.516
+      "gross_exposure": 0.5164
     }
   },
   "positions": [
@@ -108,10 +108,10 @@
       "sleeve": "TSMOM",
       "asset": "EEM",
       "direction": "LONG",
-      "weight": 0.0238,
-      "notional_usd": 476.0,
-      "unidades": 8.3509,
-      "precio": 57.0,
+      "weight": 0.0239,
+      "notional_usd": 478.0,
+      "unidades": 8.5038,
+      "precio": 56.21,
       "confidence": 0.6,
       "sl_price": null,
       "tp_price": null,
@@ -121,10 +121,10 @@
       "sleeve": "TSMOM",
       "asset": "IWM",
       "direction": "LONG",
-      "weight": 0.0436,
-      "notional_usd": 872.0,
-      "unidades": 3.3014,
-      "precio": 264.13,
+      "weight": 0.0439,
+      "notional_usd": 878.0,
+      "unidades": 3.3376,
+      "precio": 263.06,
       "confidence": 0.6,
       "sl_price": null,
       "tp_price": null,
@@ -159,11 +159,11 @@
   ],
   "portfolio": {
     "n_posiciones": 10,
-    "gross_exposure_usd": 10320.0,
-    "gross_exposure_pct": 0.1032,
+    "gross_exposure_usd": 10328.0,
+    "gross_exposure_pct": 0.1033,
     "long_pct": 0.0876,
     "short_pct": 0.0156,
-    "net_pct": 0.0719
+    "net_pct": 0.072
   },
   "warnings": [
     "sleeve RSI2 inactivo: no hay senal RSI2"

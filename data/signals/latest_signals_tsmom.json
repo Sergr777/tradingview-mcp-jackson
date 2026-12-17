@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T10:03:49.650343+00:00",
+  "generated_at": "2026-12-17T02:59:08.807358+00:00",
   "source": "TSMOM_MULTI_ETF",
   "config": {
     "version": "0.2.1",
@@ -16,14 +16,14 @@
       "SLV": 0.0181,
       "TLT": -0.0782,
       "IEI": 0.1542,
-      "EEM": 0.0238,
-      "IWM": 0.0436,
+      "EEM": 0.0239,
+      "IWM": 0.0439,
       "XLE": 0.0498,
       "XLV": 0.051
     },
     "rebalance_date": "2026-12-10",
     "n_active": 10,
-    "gross_exposure": 0.516,
+    "gross_exposure": 0.5164,
     "direction_neto": "LONG"
   },
   "market_state": {
@@ -35,8 +35,8 @@
       "SLV": 39.27,
       "TLT": 81.55,
       "IEI": 114.82,
-      "EEM": 57.0,
-      "IWM": 264.13,
+      "EEM": 56.21,
+      "IWM": 263.06,
       "XLE": 61.79,
       "XLV": 179.64
     },
